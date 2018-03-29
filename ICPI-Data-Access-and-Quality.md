@@ -1,5 +1,3 @@
-## ICPI Data Access and Quality 
-
 The primary purpose of the Data Access & Quality (DAQ) Subcommittee is to enable PEPFAR Community and ICPI members with a timely access to PEPFAR data and maximize the use of quality data. The DAQ includes a programmatic and technical focus to:
 
 Identify best practices for data use
