@@ -10,4 +10,4 @@ The primary purpose of the Data Access &amp; Quality (DAQ) Subcommittee is to en
 [Workplan](https://github.com/ICPI/DAQ/wiki/DAQ-Workplan)  
 [Release Calendar](https://github.com/ICPI/DAQ/wiki/DAQ-Release-Calendar)  
 [Membership and Roles](https://github.com/ICPI/DAQ/wiki/DAQ-Membership-and-Roles)
-
+[Inbrief](https://github.com/ICPI/DAQ/wiki/Inbrief)
