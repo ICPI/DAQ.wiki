@@ -25,7 +25,7 @@
   * Josh is currently working on pulling together data from the RPM Stoplight Tables that we could potentially update quarterly to look at coverage rates
   * Country teams need a lot of help with data integration & alignment - particularly with external data. Lots of room for engagement/training activities. These are difficult tasks to routinize across all countries though because alignment needs & structures of datasets often vary tremendously between countries - will require lots of one-on-one project work rather than general templates & codes applicable to many OUs
 * Field engagement 
-  * DAQ needs to develop a menu of specific examples of projects that we can assist country teams with. See Github Issue #10 (https://github.com/ICPI/DAQ/issues/10) & leave comments with specific examples of work that DAQ could assist a country team with. Idea is to provide concrete examples of specific problems that field staff could approach us for help with
+  * DAQ needs to develop a menu of specific examples of projects that we can assist country teams with. See Github Issue #10 (https://github.com/ICPI/DAQ/issues/10) & leave comments with specific examples of work that DAQ could assist a country team with. We want to provide concrete examples of specific problems that field staff could approach us for help with
 
 
  
