@@ -3,7 +3,7 @@
 * Github - https://github.com/ICPI/DAQ - DAQ is using Github as its primary 
   *  Did a quick walk through of Code, Issues, Projects, and Wiki tabs.
   *  All analysts/SMEs and project leads are expected to keep up-to-date with the Github site & new issues. Easy ways of doing this are by either 1) setting notification status to "Watch" so that you’re getting email updates when new issues are posted or 2) following the #DAQ_GIT Channel in Slack
-  * Observers/collaborators wouldn't necessarily need to be getting updates as frequently via slack and Github, but should know how to access the Github page links with Github. Recommend that you bookmark the site.
+  * Observers/collaborators wouldn't necessarily need to be getting updates as frequently via slack and Github, but should know how to access the Github page so that they can look up info as needed. We recommend that you bookmark the site.
   * DAQ SOW, Planned Activities, Membership & Roles, Release Calendar, Inbrief updates, and notes from biweekly meetings posted on Wiki page of DAQ Github
   * Reach out to Kristy or Abe if you have questions or need help getting started in Github
 * DAQ has two Slack channels. Slack is a collaboration & instant messaging platform that ICPI is using. Great way to collaborate across agencies since you can chat in real-time with all your colleagues. Reach out to Kristy or Abe for an invitation if you haven't already joined.
