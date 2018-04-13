@@ -1,3 +1,12 @@
+# April 9, 2018
+## System Updates
+* No new updates since last week
+## DAQ Updates
+* QCing in preparation for DRT Genie launch (April 26). 
+* Contact Kristy if interested in assisting with DRT webinar/training materials or updating MER Structured Dataset Training materials
+(based on new data element names & 5-yr age bands)
+
+
 # April 4, 2018
 ## System Updates
 * Q2 Data entry opens 4/2. Closes 5/15
