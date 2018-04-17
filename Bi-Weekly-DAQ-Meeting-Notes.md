@@ -1,4 +1,32 @@
 # April 16, 2018
+**Co-Branded Training w/ PRIME**
+
+There are several trainings related to data systems & products that are upcoming or needed. People are concerned that the field is suffering from 'webinar fatigue' and that there will be poor uptake if we put out 3 or 4 webinars around the same time. Proposing doing one longer "shallow dive" webinar that touches on the following topics (maybe ~20 minutes each). We've identified some folks who will work on the various training materials:
+1.  Group sets for DATIM pivot tables - Kristin
+2.  MSD - site x IM extracts – Aliyah, Kristy , Abe, Anu
+3.  DRT – Kristy, Imran, Shazad (need to confirm w/ Shazad)
+4.  SIMS Structured Datasets – Audrey & Shaylee
+5.  Financials???? (Jeff will let us know if he thinks there is anything needed on this topic)
+
+Tentatively first week of May – TBD
+
+Kristy will create Github tickets for each subtopic & organize them into a project on Github
+	 
+Because this will be a shallow dive webinar we will need to provide supplemental materials for each topic. We should aim to make supplemental video recordings, training materials, slides, etc. available at the time of the webinar  Needs to be easily consolidated set of materials. Can post these on sharepoint or possibly on DATIM zendesk site (like how PALS materials are posted)
+
+**Feedback on Workplan from Leads**
+* Action: Is anyone available to assist with creating the menu of services work plan?
+* JD - We should be cautious about making open ended statements about support that DAQ can provide to field teams. Can we focus on basics first about training people on using Structured Datasets. Can DAQ take PALS curriculum & build it out so that most of the analysts here could go out to any field team and teach it as sort of a mini PALS anytime they go out on TDY?
+* Even if there are some customized or unique needs we can have a core TDY package that goes out. Will need to coordinate with Leads & ICEE to figure out what that is. 
+*  Maybe there’s a couple of quicker win country teams that we have relationships with already that we can go do this for
+* We need to set realistic expectations of what we can accomplish on a TDY. Short term goals vs long term (several TDYs) dealing with larger long term issues like aligning data with MOH
+* TDYs need tangible follow ups – ideally planned in advance. 
+ 
+
+**Dataset Structural Changes**
+* There are several proposed or forthcoming changes to the structure of MER Structured Datasets (MSD). They're logged in this issue https://github.com/ICPI/DAQ/issues/17. People can provide feedback/comments on the issue
+* Will schedule follow-up meeting to discuss structural changes 
+* Code freeze is the 26th  - all changes must be final before then
 
 
 # April 2, 2018
