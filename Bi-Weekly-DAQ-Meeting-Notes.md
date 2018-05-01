@@ -1,3 +1,37 @@
+# May 1, 2018
+
+• Reviewed changes to the MSD. If at any point in time you have other suggestions for improvement you can open a Github issue & use the labels "Structured Datasets", "Enhancement", and "Data Stream: MER"
+### Confirmed changes to the MER Structured Datasets / Site x IM Genie Extracts:
+* Adding a SiteName column. The SiteName column will use the following logic: 	
+   * If facility then FacilityName else
+   * If community then CommunityName else
+   * If military PSNU then PSNU Name
+* The typeMilitary, typeCommunity, and typeFacility will be merged to one column: SiteType
+   * SiteType will have the following options: Military, Community, Facility, <null>
+* Age column renamed -> AgeAsEntered
+* Three new helper age columns will be added called -> AgeFine; AgeSemiFine; AgeCoarse
+   * Additional notes on MCAD:
+     * For MCAD rows, 15+ or <15 will be listed in the AgeAsEntered column. The AgeFine, AgeSemiFine, and AgeCoarse columns will have null values for MCAD disaggregates. This was done in order to try to minimize user error among people who use the AgeCoarse column for analysis
+     * In theory you don't need MCAD for FY18 because data entry is now mutually exclusive across age bands. However, we did see one case where it is needed now (one specific IM in a country used an unsanctioned data entry method that allowed them to bypass the mutual exclusivity validation rule. We anticipate this will be a rare problem and they have been instructed to stop).
+* FY15 & FY16 data will be removed from the standard MSDs posted to sharepoint. We will post FY15 & FY16 datasets separately as a "frequently updated historical data file." The frequently updated historical data files will be updated if: 1) there are structural changes to the datasets (e.g., new columns); 2) data element changes; 3) org hierarchy changes; or 4) IM changes/deletions that would impact historical data.
+   * Will need to add offering assistance in joining the historical data file with FY17/18 dataset to the DAQ menu of services if there are field teams who need this data & are unable to join the files themselves
+   * At a later date we can revisit whether it would be necessary to put out a special dataset around COP time that consists of FY15-FY18 APR results if that is something that country teams would find useful for planning purposes
+
+### Additional proposed changes to the MER Structured Datasets / Site x IM Genie Extracts (still under discussion or not adopted):
+* The way prioritization levels are produced in Current Prioritization columns will change. 
+   * Currently, what is displayed is the prioritization level that corresponds to the most recent time period that an indicator was available for reporting results. For example, CARE_CURR stopped being reported in FY16 so the prioritization level in those rows refers to the FY16 prioritization level. However, TX_CURR is still being reported in FY18 so the prioritization level in those rows refers to the FY18 prioritization level. 
+     * Moving forward, Current Prioritization columns will always reflect the current fiscal year's prioritization level (so in the previous example both CARE_CURR rows and TX_CURR rows will show the FY18 prioritization level). 
+* There were some UIDs that are people feel are extraneous - Regional UID, mechanismUID, dataelementUID, and categoryOptionComboUID
+   * Regional UID - agreed that this is probably not useful - Abe will ask GIS folks if they want it but if they are not then we can drop
+   * Mechanism UID - This column is helpful in trouble shooting. We will think about this one & let people know if it will be dropped
+   * Data Element UID & categoryOptionComboUID - is needed by DOD so these must stay in dataset
+* Common prefix for mechanism-related variables so that they are easily grouped together. This suggestion is deferred because we think it might cause too much disruption in code, templates, etc. 
+
+### Other business
+* The systems team will begin working on incorporating IM level datasets and the PSNU x IM datasets as Genie extracts. Exact schedule TBD but it could be as early as Q3. We're hopeful that we could get them launched no later than Q4 though. Keep this in mind when thinking about best practices for designing tools. Are there templates we could make for teams to paste extracts into so they can update their own tools?
+* Please see Github site and sign up for PALS course materials that you'd be willing to update for a 'travelling mini-PALS'. We'd like to have ready-to-go course content that people could use to do a 1 or 2 day mini PALS when they go on TDY. Courses we'd like to see included: MER Level 1, 2, & 3; Data Quality & Lifecycle Plenary; Triangulation/Integration Plenary & Hands-On Activity. What others????
+
+
 # April 16, 2018
 **Co-Branded Training w/ PRIME**
 
