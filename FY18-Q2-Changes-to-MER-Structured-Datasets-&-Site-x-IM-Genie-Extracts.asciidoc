@@ -9,8 +9,8 @@
 * Age column renamed -> AgeAsEntered
 * Three new helper age columns will be added called -> AgeFine; AgeSemiFine; AgeCoarse
 	** Additional notes on MCAD:
-		*** For MCAD rows, 15+ or <15 will be listed in the AgeAsEntered column. The AgeFine, AgeSemiFine, and AgeCoarse columns will have null values for MCAD disaggregates. This was done in order to 
-		*** MCAD: In theory you don't need MCAD for FY18 because data entry is now mutually exclusive across age bands. However, we did see one case where it is needed now (one specific IM in a country used an unsanctioned data entry method that allowed them to bypass the mutual exclusivity validation rule. We anticipate this will be a rare problem and they have been instructed to stop).
+		*** For MCAD rows, 15+ or <15 will be listed in the AgeAsEntered column. The AgeFine, AgeSemiFine, and AgeCoarse columns will have null values for MCAD disaggregates. This was done in order to try to minimize user error among people who use the AgeCoarse column for analysis
+		*** MCAD: In theory you don't need MCAD for FY18 because data entry is now mutually exclusive across age bands - so you can sum across fine, semi-fine, and coarse. However, we did see one case where it is needed now (one specific IM in a country used an unsanctioned data entry method that allowed them to bypass the mutual exclusivity validation rule. We anticipate this will be a rare problem and they have been instructed to stop).
 * FY15 & FY16 data will be removed from the standard MSDs posted to sharepoint. We will post FY15 & FY16 datasets separately as a "frequently updated historical data file." The frequently updated historical data files will be updated if: 1) there are structural changes to the datasets (e.g., new columns); 2) data element changes; 3) org hierarchy changes; or 4) IM changes/deletions that would impact historical data.
 
 
