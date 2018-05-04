@@ -1,17 +1,21 @@
 **The following changes will be made to the FY18 Q2 MER Structured Datasets and to the Q2 Site x IM Genie Extracts **
 
+* FY15 & FY16 data will be removed from the standard MSDs posted to sharepoint. We will post FY15 & FY16 datasets separately as a "frequently updated historical data file." The frequently updated historical data files will be updated if: 1) there are structural changes to the datasets (e.g., new columns); 2) data element changes; 3) org hierarchy changes; or 4) IM changes/deletions that would impact historical data.
 * Adding a SiteName column. The SiteName column will use the following logic: 
-** If facility then FacilityName else
-		** If community then CommunityName else
+** If facility then Facility Name else
+		** If community then Community Name else
 		** If military PSNU then PSNU Name
 * The typeMilitary, typeCommunity, and typeFacility will be merged to one column: SiteType
 ** SiteType will have the following options: Military, Community, Facility, <null>
 * Age column renamed -> AgeAsEntered
 * Three new helper age columns will be added called -> AgeFine; AgeSemiFine; AgeCoarse
-	** Additional notes on Most Complete Age Disaggregate (MCAD):
+	** AgeFine can be used for anyone interested in analyzing only the new Fine (i.e., 5-year) age bands that began in FY18Q2.
+	** AgeSemiFine includes data both from the SemiFine (which includes the age band 25-49) and the Fine (e.g., which aggregates 25-29, 30-34, 35-39, and 40-49 into 25-49) age bands. This is particularly useful when data completeness is low for the Fine age bands. 
+	** AgeCoarse includes data that was entered into the Coarse (<15/15+) age bands in the data entry screen. It also includes the Fine and SemiFine age band data but aggregates it into <15 or 15+ age bands. This is particularly useful when data completeness for both Fine and SemiFine age bands are low. When analyzing FY18 data, the AgeCoarse column is the preferred method of analyzing <15 or 15+. However, if analyzing data from previous fiscal years, the Most Complete Age Disaggregate (MCAD) is the preferred method of analyzing <15 or 15+ data.   
+	** Additional notes on MCAD:
 		*** For MCAD rows, 15+ or <15 age will be listed in the AgeAsEntered column. The AgeFine, AgeSemiFine, and AgeCoarse columns will have null values for MCAD disaggregates. This was done in order to try to minimize user error among people who use the AgeCoarse column for analysis
-		*** MCAD: In theory you don't need MCAD for FY18 because data entry is now mutually exclusive across age bands - so you can sum across fine, semi-fine, and coarse disaggregations. However, we did see one case where MCAD is needed now (one IM in a country used an unsanctioned data entry method that allowed them to bypass the mutual exclusivity validation rule and enter data for a site at both fine & coarse level). We anticipate this will be a rare problem and they have been instructed to only used sanctioned data entry/import methods.
-* FY15 & FY16 data will be removed from the standard MSDs posted to sharepoint. We will post FY15 & FY16 datasets separately as a "frequently updated historical data file." The frequently updated historical data files will be updated if: 1) there are structural changes to the datasets (e.g., new columns); 2) data element changes; 3) org hierarchy changes; or 4) IM changes/deletions that would impact historical data.
+		*** MCAD: In general you don't need MCAD for FY18 because data entry screens enforce mutually exclusive across age bands (e.g., if you start entering Semifine data you can not also enter Coarse data for that Site/IM). This means that you can sum or aggregate across fine, semi-fine, and coarse disaggregations without fear of double counting results. However, we did see one case where MCAD is needed now (one IM in a country used an unsanctioned data entry method that allowed them to bypass the mutual exclusivity validation rule and enter data for a site at both fine & coarse level). We anticipate this will be a rare problem and they have been instructed to only used sanctioned data entry/import methods.
+
 
 
 
