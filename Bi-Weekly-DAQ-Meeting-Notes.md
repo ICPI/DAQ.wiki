@@ -1,3 +1,123 @@
+# January 28, 2019
+
+Attendance <br/>
+Phone: Leigh, Josh, Katya, Katie <br/>
+In Person: Shazad, Brittney, Pooja, Aliyah, Anu, Nicole, Stephanie, Imran, Shaylee, Dereje, Mala, Faith, Jasmine
+
+Agenda for 01/28/2019
+-
+
+- **New format for MSD – timeline and implications** [https://github.com/ICPI/DAQ/issues/48](https://github.com/ICPI/DAQ/issues/48)
+  - Feedback from those who looked at the new format
+  - Will generate one or two site level datasets in new format **(ACTION: Stephanie)**
+  - Most people are updating scripts and not tools, since the change is just the period columns
+  - Summary of Updates
+    - Updates needs to be shared with ICPI community ** (ACTION: Jasmine)**
+    - Org hierarchy updates are happening ** (ACTION: All members need to review)**
+    - Age fields are getting new names
+    - Results/status field
+      - Status HIV. Status TB. Status, Status CX
+  - For the new structure of the dataset, how should individuals submit feedback?
+    - Submit a ticket [https://datim.zendesk.com/hc/en-us](https://datim.zendesk.com/hc/en-us)
+    - There is an issue with the OVC\_SERV total numerator  ** (ACTION: Katya to submit ticket - Stephanie to review)**
+  - Does anyone use the reports for in country tools?  **(ACTION: Pooja to share)**
+    - Who is downloading the daily OU/IM/PSNU/IM
+    - Zambia uses it for their processes, who else?
+    - Use the report - then review to see if it is
+  - Will set up a webinar during the Q1 cleaning period - doing an overview of the new structure **(ACTION: Pooja)**
+    - Offer TA around finding resources to update scripts
+    - April 1st is a good date to plan the webinar  **(ACTION: Pooja)**
+  - On April 1, Daily Genie and  MSD will be in different data structures during the data entry period for those 6 weeks.
+  - Genie, MSD,  and Daily will be different
+
+- **MSD current known issues**
+  - OVC - see above
+  - Summary of other known issues at FY18Q4 [https://github.com/ICPI/DAQ/issues/49](https://github.com/ICPI/DAQ/issues/49)
+
+- **Genie recommendations – future of Genie**
+  - MSD getting rid of MCAD and using coarse age
+    - Use age to filter your data for a particular indicator instead of having to use both
+    - MCAD is now gone, you need to pick the new age groups
+    - Prevents people from entering both fine and coarse at a site, but any one OU could have both
+    - They roll the fine up to coarse
+  - Genie Filters: You will have more pulls per country
+    - The indicator filters are dependent on geography
+    - Selections reset - it would be nice if the indicators didn&#39;t reset each time  **(ACTION: Stephanie)**
+    - Add a feature to &quot;retain these filters&quot; similar to what is done for OU in Pano   **(ACTION: Stephanie)**
+  - PMTCT EID denominator  change
+    - The denominator starting in FY19 is complicated, it is the aggregate of PMTCT stat pos and one of the HTS test modalities post ANC 1
+    - Can we autocalcualte ?
+    - Program sign off is - Kristine Clark, Ebonnie, Kristin Roha
+      - It was a global ticket and it never got rectified
+      - They didn&#39;t give sign off so it is on hold
+      - Reach out to Clark, Roha, and Ebonnie to advance the issue  **(ACTION: Katie)**
+  - PMTCT cascade
+    - Some indicators have been turned into total num and total denom, but there are a few that require several layers in pivot tables
+    - TB tends to have a similar cascade, maybe they can be harmonized
+    - Move some of the other indicators into a total numerator status as well
+  - Is it possible to add SNU 2 to the dataset?
+    - Leigh will submit a ticket  **(ACTION: Leigh)**
+    - Kenya and Rwanda are affected
+    - In some OUs PSNU and SNU1 are the same
+    - Suggesting adding SNU2
+  - There are some redundant columns in the dataset
+    - Already removed them
+    - Country name
+  - Do a quick survey   **(ACTION: Pooja)**
+    - Different type of users
+    - Country teams
+    - HQ
+    - Country teams probably need fewer time periods
+    - Annual trends dataset
+    - Quarterly Trends dataset
+    - Size, usability, etc.
+
+- **Genie output functionality**
+  - Genie future and next steps
+  - Data access
+  - Data quality
+  - API
+  - AWS cloud storage
+  - Outstanding question - who owns the Genie on the PRIME side?  **(ACTION: Pooja)**
+
+- **ER Dataset recommendation** s
+  - MSD and ER harmonization
+  - Stephanie  would like to  discuss a proposal to move to the MSD naming conventions to the ones in ER
+  - Have a separate meeting to discuss MSD and ER  (take a look in March) **(ACTION: Pooja Stephanie, PET, Jasmine)**
+
+- **DRT future changes**
+  - Focus on Q1 indicators
+  - Phase 2 - Q2&amp;Q4 indicators and any enhancements
+    - Variance checks
+    - Validation streamlining
+    - Some indicators can be merged
+  - Needs to happen soon -
+    - Shazad, leigh, abe led last round
+    - Shazad will take the lead on the next steps of the project **(ACTION: Shazad)**
+    - If we need to deploy on April 1 for Q2
+      - TB is already done
+      - More testing to do
+    - Any further changes would be a hot fix, will need a week or 2
+    - March 22 and April 1
+    - Need to know what the fixes are by early March
+  - Variance Checks
+    - Compares Q1 and Q2
+    - We define a threshold
+    - Loop in the stats people - ray and others, they are doing these analyses also **(ACTION: Imran and Shazad)**
+    - Imran will lead the Variance checks conversation **(ACTION: Imran)**
+      - Include Leigh and Jacob Dee in the conversations
+- **DAQ co-lead transition** [https://github.com/ICPI/DAQ/issues](https://github.com/ICPI/DAQ/issues)
+  - In the meantime, email icpi@state.gov
+  - In the short term, the DAQ will be project based. For example, projects focusing on the DRT, Genie, MSD.
+  - Use the GitHub repo to keep track of what is going on
+  - Contribute without having to have a meeting
+  - DRT project - create an issue **(ACTION: Shazad)** [https://github.com/ICPI/DAQ/issues/51](https://github.com/ICPI/DAQ/issues/51)
+  - Variance Checks Project - create an issue **(ACTION: Imran )**
+  - MSD new format - create an issue **(ACTION: Pooja)**
+- AOB
+  - Review SOW [https://github.com/ICPI/DAQ/wiki/Scope-of-Work](https://github.com/ICPI/DAQ/wiki/Scope-of-Work)
+
+
 # May 1, 2018
 
 • Reviewed changes to the MSD. If at any point in time you have other suggestions for improvement you can open a Github issue & use the labels "Structured Datasets", "Enhancement", and "Data Stream: MER"
