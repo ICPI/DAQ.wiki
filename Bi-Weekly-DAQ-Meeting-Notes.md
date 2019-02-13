@@ -1,3 +1,115 @@
+# February 11, 2019
+
+**Attendance** <br/>
+**Phone** : Leigh, Aliyah <br/>
+**In Room:** Aaron, Shazad, Dereje, Nicole, Faith, Jamie, Pooja, William, Jasmine, Katya, Aaron, Imran, JP
+
+**DAQ Meeting Notes** – Monday, February 11, 2019
+Notes on [GitHub Here](https://github.com/ICPI/DAQ/wiki/Bi-Weekly-DAQ-Meeting-Notes)
+Documents on [SharePoint Here](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FData%20Access%20and%20Quality%20%28DAQ%29&amp;FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&amp;View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D)
+
+- **Updates &amp; Requests**
+  - OVC R Code Support (see attached)
+    - New format to current MSD and identified 6 issues
+    - Perhaps the issue is due to the memory limit in R - Katya increased the limit, but needs someone else  to review
+    - Need a volunteer to run the script to share the totals and number of observations in new MSD format and OLD MSD format   ** (ACTION: Imran)**
+- **SNU2 for Rwanda Request**   [https://github.com/ICPI/ICPIutilities/issues/48](https://github.com/ICPI/ICPIutilities/issues/48)
+  -  Initial dataset is created - need  to update code to run on in process dataset
+    - Save on [SP here](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FData%20Access%20and%20Quality%20%28DAQ%29&amp;FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&amp;View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D)
+    - Post code here  [https://github.com/ICPI/ICPIutilities](https://github.com/ICPI/ICPIutilities)
+  - Background on Request
+    - There is a critical missing SNU in the site x im genie extract
+    - SNU2 should be added to the dataset for Rwanda
+    - It was initially an addition for the formal MSD structure, but may only be an issue for Rwanda since Kenya does not need SNU2. Need to follow up on Burundi&#39;s needs
+    - Josh requested that we pause to think through details
+    - How easy would this be on an in process dataset?
+      - It is possible to add it to the in process data
+      - Short term - Shazad can tweak the script since he doesn&#39;t have in process data **(ACTION: Shazad)**
+    - In process  data  - ICPI doesn&#39;t have access at the moment. Need to request **(ACTION: Jasmine)**
+    - An option is to adjust the hierarchy in the DATIM instead of us modifying it downstream
+      - If PSNU and SNU are the same, then bump it up so that SNU2, which is missing should be SNU1, and PSNU and SNU
+      - This isn&#39;t appropriate for Rwanda
+      - Rwanda needs  the analytics at SNU2 level
+      - Creating an ICPI utility that would address this so that we don&#39;t have to ask people to update this quarterly  **(ACTION: Shazad)**
+    - Next Steps
+      - Leigh and Shazad will work together on next steps.
+      - Shazad will update the script. **(ACTION: Shazad)**
+      -  Leigh will send the dataset. Then Leigh will run the script.  **(ACTION: Leigh)**
+    - Aaron will look into creating the ICPI utilities for site x IM extract
+
+[**DRT Working Group Agenda**](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FData%20Access%20and%20Quality%20%28DAQ%29%2FWorking%20documents&amp;FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&amp;View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D)
+
+[https://github.com/ICPI/DAQ/issues/51](https://github.com/ICPI/DAQ/issues/51)
+
+- **FY19Q2 Updates** - **deadline** early March so everything can be finalized by March 22/April 1
+- **Review existing checks**
+  - Volunteers to review existing checks. The follow individuals have reviewed them already.
+    - Leigh  - Treatment
+    - Shazad - testing
+    - Catherine - TB
+- **Consider expansion/inclusion of new indicators (ie TX\_ML, OVC)**
+  - Want to review some indicators not included in the DRT
+    - TX\_ML **(ACTION: Leigh to reach out to Michelle Williams)**
+    - OVC data quality checks **(ACTION: Leigh &amp; Katya)**
+    - PrEP **(ACTION: Leigh to reach out to Kimi and Erin)**
+    - Cervical Cancer Screening **(ACTION: Leigh to reach out to Catherine and Shaylee)**
+    - AGYW PREV **(ACTION: Leigh to reach out to Kimi and Erin)**
+  - Major indicators have been reviewed , but need more to be included
+  - OVC developed  - Katya and Erin to propose some checks
+  - Need to have items in by early March so they can be closed by March 22
+
+- **Action: Divvy up indicators for review, revision, addition  **
+  - DRT template review – (info tabs)
+    - Need to review the info tabs, to make sure they are relevant, up to date, and accurate
+    - Images, text, etc
+    - There are two tabs
+    - May also want to think about reordering tabs
+    - Nicole will review  **(ACTION: Nicole)**
+  - Discuss check consolidation
+    - Feasibility, Need, LOE, Timeline
+    - Do people think this is a good idea?
+    - Is it possible - need to ask Stephanie
+    - Currently, it is set up so that you can only do one side of the equation at a time, which means there are duplicate checks for targets and results.
+    - It is feasible to consolidate in SQL
+      - There are inequalities in the SQL script.
+      - It is one check. It could be a single equation that shows if they are equal to each other - instead of saying that one is not equal and the other is not equal
+      - Currently it is doing a match instead  of an inequality
+      - Imran and Stephanie to follow up to discuss details of potentially consolidating the checks for **Q3**** (ACTION: Imran and Stephanie)**
+    - Need to clarify the use and ease with end users
+      - We should go through the process of consolidation with a more holistic approach - what else do we want to update?
+      - What else could be consolidated.
+      - Will get more information on the use case of this before moving forward
+  - Variance Checks
+    - What does this look like? How would we do this? How do we go about this?
+    - This was initially for the denominators workstream because they were looking at too much variance or too little, but it wasn&#39;t feasible because of implementation - the code at the time had to be run in  Python or SQL
+    - Ray, Josh discussed some items. Need to revisit the conversation for details and a status check
+    - Next Steps
+      - Is it possible  - review it as a group
+      - Include this as a user feedback survey
+      - IS someone already working on this
+      - Set up a meeting with Ray, Imran, Shazad, Leigh, Josh  and others as interested. **(ACTION: Jasmine - email)**
+  - User Feedback Survey
+    - Utility/objectives, timeline, process
+    - Include the consolidation items
+    - Include variables
+    - Want to make sure this is eventually sent to program area POCs, and users in the field who use the DRT
+    - Pooja will review gaps in document and resend.
+    - **DAQ should NOT** send a mass communication out to users, the exercise is analytic to see how many users there are, what countries are using it, we need to see who is using this tool
+      - This is similar to what we do with the sharepoint metrics
+      - Want to see which Ous use the DRT
+      - Is it primarily HQ or Field?
+    - Questions in the communication
+    - Draft Survey in GitHUb  [https://github.com/ICPI/DAQ](https://github.com/ICPI/DAQ)  **(ACTION: Shazad) **
+- **AOB**
+  - There are several countries that use the extract for data review
+  - Some people still use DATIM pivot tables
+  - DATIM updates in Q1 have resulted in Q1 and teams have challenges pulling data in pivot tables
+  - Data access - people are struggling to pull testing results from DATIM
+  - Need to have guidance put out on pivot table use, it needs to happen when the updates happen in DATIM - **(ACTION: Pooja)**
+
+
+
+
 # January 28, 2019
 
 Attendance <br/>
