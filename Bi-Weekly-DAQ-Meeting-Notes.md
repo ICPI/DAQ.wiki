@@ -1,3 +1,125 @@
+
+# Monday, February 25, 2019
+
+**Attendance:**
+
+**Phone** : Aaron, Aliyah, Leigh, Josh, Stephanie, Katie
+**In Room:** Shaylee, Shazad, Dereje, Nicole, Faith, Jamie, Pooja, William, Jasmine, Aaron, Imran, Mellissa, Eda, Kristen R, Kathrine, Jamie, Randy, Anubuti
+
+- [**DRT Project Status**](https://github.com/ICPI/DAQ/issues/53) **(Leigh &amp; Shazad)**
+  - Suggestion to remove redundancies
+  - Need to figure out who is using the DRT
+  - How can we incorporate user feedback
+  - Assign a ticket for Stephanie and Imran for the follow up (ACTION: Jasmine, Imran, Stephanie)
+  - Get a list of all of the checks being discussed now and send to Pooja and Stephanie to anticipate LOE and when these checks can be incorporated (ACTION: Shazad and Leigh)
+  - Proposed Checks
+    - TB Stat
+    - Cervical cancer
+    - Prevention indicator
+    - OVC
+    - HRA
+- **Genie:** [**DRT Users**](https://github.com/ICPI/DAQ/issues/56) **(Pooja &amp; Jasmine)**
+  - Pooja will send an updated report of Genie Users (ACTION: Pooja)
+  - New Report will include
+    - User account type - HQ or OU or partner
+    - Name
+    - Email
+    - Agency
+    - Agency would then want to look to see if their users are actually
+    - Which OU are they assigned to?
+  - Who is using the DRT?
+  - Develop an outline for a user group survey (DAQ) (ACTION: Jasmine to create a GH Ticket and tag members)
+    - What is useful in the DRT
+    - What is redundant
+    - What can be added to make it more useful
+  - Nicole volunteered to draft questions (ACTION: Nicole)
+  - Once survey has been vetted by group and PRIME, PRIME will contact users to distribute the survey
+- [**MSD Fine Age/Band Issues (Shazad)**](https://github.com/ICPI/DAQ/issues/54)
+  - Ended up being a false alarm
+  - PMTCT indicator  issues is still an issue
+  - There is still an issue with age bands for certain implanting partners in certain OU&#39;s (Kenya)
+
+- **Calculated indicators &amp; Nomenclature (Jamie)**
+  - There is a lot of discusion in ECT 3, Care and TX folks around the retention proxies
+  - Retention Proxies
+    - Retention proxies - people trying to standardize nomenclature, discussion points, and calculations
+    - Not all are actually retention proxies - they have different methods and interpretations
+  - The best way to address these issues is at the MER guidance level.
+    - For next year, plan to add these calculated indicators to the MER guidance
+    - Additional calculations you could add to MER guidance
+    - NET\_NEW should be added to MER guidance
+    - PDH should calculate it and then it would be available downstream to Pano and MSD
+    - There are new calculated indicators (Cervical Cancer Positive)
+    - Need to have a process around calculated indicators
+  - There is a need to propose what would be helpful to put forward for a formal proposal for calculated indicators
+  - Have the discussion early and develop one unified proposal of indicators would be helpful for systems team
+  - This proposal should go to PDH (Derek, Jeff) and Stephanie
+  - Need to determine what is the threshold to add things to the PDH
+  - Ratios are issues  - need to think through this more
+  - Action Items and Potential Steps
+    - Set up working session to brainstorm calculated indicators post COP (Jasmine and Shazad)
+    - Develop list of calculated indicators (PRIME &amp; DAQ)
+    - Develop special considerations for ratios
+    - PRIME and DAQ agree on draft
+    - Share draft with Jeff, Derek, and Stephanie
+    - Determine implications for implementation
+    - PRIME to determine how to incorporate into MER guidance (Roha, Eda)
+
+- **Release notes &amp; known data issues (Pooja)**
+  - How can the DAQ be more involved with supporting the release notes, like it did in the past
+  - Examples of current know issues that could have more detail
+    - Cervical cancer screen pos
+    - OVC SERV
+    - There is an issue with the &quot;disaggregate column&quot; but most people use &quot;standardized disagg&quot; column anyway
+  - Need to have a broader conversation around how the DAQ could be more involved in the release notes
+  - PRIME is considering revamping the release notes - they are currently long and unwieldy
+  - Current release notes include
+    - Users guide and data dictionary
+    - Release notes (what are the data issues and caveats)
+  - Suggestion for revision is to break up the release notes into two parts and have the release notes really focus in on current issues and caveats and have the &quot;user guide&quot; portion alluded to, but not included in the release notes
+  - What are some ways we could distribute the release notes?
+    - PDF?
+    - HTML?
+      - It could be easily searchable
+    - Send summary email with highlights
+    - Break out training piece
+  - Let&#39;s brainstorm how to revamp this
+    - Release notes - point to the pivot table cheat sheets
+  - Current version has already undergone some revisions
+    - Changed the formatting in the document
+    - Added user action
+    - Expected resolution
+  - Action Items and Follow up
+    - Suggestion to ADD which system this affects (Jasmine and Shazad)
+    - Create Issue in GH to start conversation around additional ideas for release notes and user guide of MSDs (Jasmine and Shazad)
+- **Job Aid for Pivot Tables updates (Pooja &amp; William)**
+  - In the process of being updated
+  - Pooja, Roha and Eda to follow up
+
+- **ICPI Utilities in R (Josh)**
+  - Teams can submit engagements for ICPI Utilities in R to be incorporated
+  - Teams need to update codes on GH – (Jasmine, Josh, Imran to follow up with them)
+  - Imran and Josh to collaborate to determine which teams have updated their code on GH, who needs to push code, and which functions should be added to ICPI utilities
+  - Working Session – TBD
+    - Set up a working session to refresh analysts on how to commit code and how to functionalize things (follow up session from last years GH training). (ACTION: Josh, Imran)
+    - Review steps with users about how to do this work
+    - Recirculate GH workshop
+    - Plan follow up workshop
+
+- **New data structure in FY19Q2**
+  - Develop new user guide
+  - This can be a part of the updated release notes project
+  - Put on DAQ Agenda/working session (Jasmine and Shazad)
+    - Need to establish timeline
+    - Identify a project POC
+- **To Do**
+  - Transfer action items to GitHub (Jasmine and Faith)
+
+
+
+**Notes recorded by** : Faith Fawale and Jasmine Buttolph
+
+
 # February 11, 2019
 
 **Attendance** <br/>
