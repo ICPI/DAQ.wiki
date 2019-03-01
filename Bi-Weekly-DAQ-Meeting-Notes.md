@@ -6,6 +6,8 @@
 **Phone** : Aaron, Aliyah, Leigh, Josh, Stephanie, Katie
 **In Room:** Shaylee, Shazad, Dereje, Nicole, Faith, Jamie, Pooja, William, Jasmine, Aaron, Imran, Mellissa, Eda, Kristen R, Kathrine, Jamie, Randy, Anubuti
 
+Documents on [DAQ Admin SP Page](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FData%20Access%20and%20Quality%20%28DAQ%29%2FAdmin%2FMeeting%20Notes%20and%20Docs&FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D)
+
 - [**DRT Project Status**](https://github.com/ICPI/DAQ/issues/53) **(Leigh &amp; Shazad)**
   - Suggestion to remove redundancies
   - Need to figure out who is using the DRT
