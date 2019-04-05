@@ -1,3 +1,68 @@
+# Monday, March 25, 2019
+**Attendance** : Leigh, Jasmine, Pooja, Shaylee, Katya, Aliyah, Nicole, Randy, Faith, Mala, Roma, Anu, Jamie, Eda, Roha, Melissa, Will , JP, Josh
+
+Notes on [GitHub Here](https://github.com/ICPI/DAQ/wiki/Bi-Weekly-DAQ-Meeting-Notes)
+
+Documents on [SharePoint Here](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Clusters/Data%20Access%20and%20Quality%20(DAQ)/Admin/Meeting%20Notes%20and%20Docs)
+
+- **DRT Status FY19Q2**
+  - DRT Template - volunteer to update the template - Leigh
+  - User testing  - Shazad Faith, Field Users (Josh to forward)
+    - Follow up with Lindsey (JOSH)
+    - Completed by: Need to identify the timeline Stephanie suggested - April 3 - review dates
+
+- **MSD Early Testing**
+  - Earlier on in the process
+  - Formalized meeting structure to meet with Stephanie
+  - Who would be a part of it - Formal strategy meeting with Stephanie - less formal meeting routinely
+  - What is Stephanie&#39;s availability
+
+- **Check in with Data Management Team (Stephanie)**
+  - Set up a meeting to discuss her priorities
+  - What does she need and what is missing
+  - What can ICPI support
+  - Move DAQ meeting to better suit groups schedule . Will send a doodle **(ACTION: Shazad)**
+
+- **Calculated Indicators**
+  - Need a project POC on the ICPI side  **(ACTION: Jamie)**
+  - Stephani will lead this project, and we will bring this back up as a visible project that gets routine input
+
+- **Genie**
+  - Testing of Semi-Long format
+    - Row limit in the genie increased to 9.2 million
+    - Frozen and daily
+    - Daily worked fine for all Ous - tested large Ous
+    - Frozen ones had errors - the row limit error said it was too high, and the other was round filters, though there were none
+    - Frozen still needs to be worked on
+    - Need to check in status
+  - User Report Analysis on [SharePoint](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FData%20Access%20and%20Quality%20%28DAQ%29%2FData%20Review%20Tool%20%28DRT%29&amp;FolderCTID=0x01200080CC6F83D1766F4D9E3497D4529EC74A&amp;View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D&amp;InitialTabId=Ribbon%2ERead&amp;VisibilityContext=WSSTabPersistence)
+    - Results  show the importance of surveying different user types for different enhancements of the genie
+    - Follow up with M&amp;E POCs as a first step to getting feedback on Genie User Report analysis
+      - Work with the M&amp;E POCs to get their reactions and thoughts about what they would want to have in a user feedback survey
+      - Ask them - Are you surprised by how people are accessing data
+      - Is this new info to you?
+      - Remediation point
+    - Email M&amp;E POCs  and ISMES - ask a few questions **(ACTION: Shazad)**
+    - Get this user report analysis  semi-annually - put on calendar **(ACTION: Jasmine and Will)**
+
+- **Release Notes Revision (Splitting Notes &amp; User Guide)**
+  - Release notes are large and the rest of the info is contextual
+  - One page release notes - this is what I need to know. Summary. Known data issues.
+  - User Guide -
+    - How do I use it, build, open it, etc.
+    - Who can own the user guide for the MSD?
+    - NEED A POC in the DAQ
+    - Capacity building group in DAQ  **(ACTION: Shazad, Randy, Aaron)**
+      - Shazad
+      - Randy
+      - Aaron
+    - Timeline FY19Q2
+      - This will be a time when new users will want to do this
+      - Repackage it
+- William taking on the data management meetings
+- Countdown to MSD Semi-Long Format (FY19Q2- May 15)
+
+
 
 # Monday, February 25, 2019
 
