@@ -1,5 +1,46 @@
+# Monday, April 8, 2019
+**Attendance** : Jasmine, William, Leigh, Aliyah, Imran, Jamie, Katya, Jenny, Roha, Faith, Anu, Shaylee, Stephanie, Katie, Shazad
+
+Notes on [GitHub Here](https://github.com/ICPI/DAQ/wiki/Bi-Weekly-DAQ-Meeting-Notes)
+
+Documents on [SharePoint Here](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Clusters/Data%20Access%20and%20Quality%20(DAQ)/Admin/Meeting%20Notes%20and%20Docs)
+
+* DRT User Testing
+  - Volunteers: Imran, Faith, Anu, Aliyah, Shazad
+  - Stephanie sent out instructions
+  - Stephanie needs DATIM usernames to give access (Shazad)
+
+* Calculated Indicators Project 
+  - See attached document
+  - Stephanie will take feedback on structure and content until Wednesday this week (DAQ)
+  - Finalize a structure/format going forward 
+  - Objective of doc: to show what rules PDH observes for producing calculated indicators
+  - Will not document NET_NEW or MCAD 
+  - Add columns for reporting frequency and nature of aggregating (snapshot or sum)
+  - Stephanie to share older calculated indicator document (Stephanie) 
+
+* Genie User Testing
+  - All OUs should now be available in dev environment for testing
+  - PSNUxIM dataset may see row limit expansion 
+  - After April 15, Genie MSD format will match MSD new Semi-Long format
+  - Imran, Faith, Shaylee to resume user testing this week, in tandem with DRT testing
+
+* MSD Early Release Testing 
+  - See Stephanie’s email for agreeing on a time to do testing (DAQ)
+  - PURPOSE:  Test the new data for FY2019 Q2 as well as adjust to the updated format/structure for the MSDs
+  - DAQ-wide activity 
+  - Expect testing to take 1.5-2 hours
+  - A time between 4/16 -4/24
+  - In-process, real data encouraged instead of mock data so clinical cascade doesn’t break, trends, etc
+
+* AOB
+  - Fill out membership agreement (ACTION: All DAQ members)
+  - https://docs.google.com/forms/d/1hVtVXxNtngkNcQU-l5oabRVjKRqfaFD-S9ZU8gjRrFE/viewform?edit_requested=true
+
+
+
 # Monday, March 25, 2019
-**Attendance** : Leigh, Jasmine, Pooja, Shaylee, Katya, Aliyah, Nicole, Randy, Faith, Mala, Roma, Anu, Jamie, Eda, Roha, Melissa, Will , JP, Josh
+**Attendance** : Leigh, Jasmine, Pooja, Shaylee, Katya, Aliyah, Nicole, Randy, Faith, Mala, Roma, Anu, Jamie, Eda, Roha, Melissa, Will , JP, Josh, Shazad
 
 Notes on [GitHub Here](https://github.com/ICPI/DAQ/wiki/Bi-Weekly-DAQ-Meeting-Notes)
 
