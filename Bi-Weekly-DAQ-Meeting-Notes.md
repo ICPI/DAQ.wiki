@@ -1,3 +1,79 @@
+# Monday April 22, 2019
+DAQ Meeting Notes 4/22
+
+**Folders (meeting notes, projects, products, etc)**
+
+[https://github.com/icpi/daq](https://github.com/icpi/daq)
+
+[SharePoint - DAQ](https://www.pepfar.net/OGAC-HQ/icpi/Shared%20Documents/Forms/AllItems.aspx?RootFolder=%2FOGAC%2DHQ%2Ficpi%2FShared%20Documents%2FClusters%2FData%20Access%20and%20Quality%20%28DAQ%29&amp;FolderCTID=0x012000C815322C717A7E4B8164EA374FA254EC002682B939F9BED347BD49E43D77D3C691&amp;View=%7B94C838B2%2DE166%2D4122%2DB8B4%2D7BEB9E1BC12B%7D)
+
+**Attendance** : Faith, Imran, William, Shaylee, Katie, Stephanie, Jasmine, JP
+
+**Notes**
+
+- Reminder: DAQ meeting time doodle poll closes 4/24  [https://doodle.com/poll/zn2dcs6xuu4y9m3h](https://doodle.com/poll/zn2dcs6xuu4y9m3h)
+- Cluster Membership - please fill out the google form if you want to get calendar invites, notes, be active as an analyst, etc.
+- MSD early release user testing (discuss with group) [https://github.com/ICPI/DAQ/issues/48](https://github.com/ICPI/DAQ/issues/48)
+  - Session 1 successful; send any feedback to Stephanie (see attached notes)
+    - Review Notes or GH ticket  (ACTION: all members)
+  - Session 2  scheduled for 4/23
+  - Continue with testing and send feedback to Stephanie
+
+\&lt;\&lt;Pre-MSD Release Review Action Items (part 1).docx\&gt;\&gt;
+
+- MSD users guide Revision project [https://github.com/ICPI/DAQ/issues/59](https://github.com/ICPI/DAQ/issues/59)
+  - Volunteers needed (2-3 people)
+    - Fait
+    - William
+  - Genie user guide is being updated - William is POC
+  - Merge these projects and think about data access specific considerations (genie or pano)
+  - Updated all MSD materials to reflect new MSD format - May 15
+
+-
+  -
+    - Aliyah&#39;s presentation (1 person) - Faith
+    - MSD Exercise documents (1-2 people)
+    - Users guide (same as above) - William
+    -
+    - Trends over time slides (to ultimately be rolled into Aliyah slide deck) (1-2 people)- Faith
+  - MER Cheat Sheets [https://github.com/ICPI/DAQ/issues/59](https://github.com/ICPI/DAQ/issues/59)
+
+-
+  -
+    - Update old cheat sheets
+    - Create new ones?
+    - Cheat Sheets (1 person/program area)
+      - HTS - Shazad
+      - PMTCT - Katie
+      - TX - Imran to check with Michelle and Nicole
+      - TB - Catherine
+      - OVC - Katya and Erin
+
+- Calculated Indicators Project Update [https://github.com/ICPI/DAQ/issues/58](https://github.com/ICPI/DAQ/issues/58)
+  - Currently working on first iteration of project using the semi-annual indicators
+    - OVC, Cervical Cancer, TB, AGYW
+  - Calculations Include: Total num, denom, other disagg specific calculations, OVC\&lt;18, etc.
+  - Current project includes:  documenting all of the calculations, identifying the communication channels, outlining the review process and POCs, determining who reviews, and how to provide feedback on a quarterly basis.
+  - Mini launch of the calculated indicators project process with ICPI &amp; PRIME systems team
+    - Current process will include a combination of email and GH
+    - Frequency: Once per quarter
+  - Participation is key - Provide feedback on:
+    - Templates
+    - Process
+    - Content
+
+- PEPFAR system Data Management Call Updates
+  - AGYW\_PREV ages to be revised in DATIM entry screens (0-6 months, 7-12 months)
+  - Prioritization group sets in DATIM may include toggle between FY20 targets/FY19 results
+  - Not finalized in genie or analytic workspaces. Different prioritizations in different years currently shows as different rows
+- Reminders:
+
+-
+  - MER Data reporting issues tracker
+  - FY20 targets in &#39;Daily&#39; Genie
+- AOB
+
+
 # Monday, April 8, 2019
 **Attendance** : Jasmine, William, Leigh, Aliyah, Imran, Jamie, Katya, Jenny, Roha, Faith, Anu, Shaylee, Stephanie, Katie, Shazad
 
