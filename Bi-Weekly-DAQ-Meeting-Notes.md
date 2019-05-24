@@ -1,6 +1,24 @@
 # Thursday May 23, 2019
 DAQ Meeting Notes 5/23
 
+Attendees: Faith, Shaylee, Will, Mala, Anu, Katie, Will, Kimi, Randy, Josh, Jamie, Shazad
+
+ - **New DAQ meeting time**: Tuesdays 3-4pm, biweekly.  **Shazad** to send out new meeting invite 
+ - **MSD slide deck updates**:  They are updated and on DAQ GH. **Shazad** will post on SP and ask OCM where else it should go
+ - **Updating MSD users guide:** Link to software import codes is broken. Need to update the code for importing into software, and fix the link. **Shazad** will reach out to individuals for that.
+ - **Genie:** FY17 is available now in the fiscal year drop down in ‘frozen’ Genie. However, FY17 is still not in the drop down in ‘Daily’.  **Shazad** to follow up to ticket created earlier in the week
+  -  Downloading MSDs from Genie in the future: Josh: DAQ should take a stance on downloading in Genie vs. Pano, and let Will/systems know our position. **DAQ to discuss at next meeting**.
+  -  Genie Requests: Will to take note and communicate to Genie developers for LOE
+  - expand features of Genie to batch downloading(Randy Y.), 
+   -  same mechanism for downloading MSDs as Pano (Shazad), 
+   -  preset filters for reports (Randy Y.), 
+   -  DREAMS SNUs toggle (Kimi can provide list of DREAMS SNUs)
+   -  Prevent the reset of indicator selections when selecting different OUs (Anu)
+ - OUxIM MSD is now too large for excel: Communication on this needs to be updated. Update language in MSD users guide and frozen Genie **(Will). DAQ** to talk more about implications of this with broader audiences. What is our approach for broader trainings, Genie?  
+ - AGYW_PREV structural change in MSD: **Kimi **will provide screenshots of desired format to Will 
+ - MER data reporting issues tracker: **Anu** will maintain in until Shazad returns. Shazad to show Anu where this sits and update GH issue
+ - MER Cheat Sheets (HTS, OVC, TX, PMTCT, TB): **Shazad** to reach out to Faith on OVC progress. Shazad to revive the GH issue to get everyone implicated on board. 
+ - Documentation on Calculated Indicators: May 31 for feedback on current iteration of document. Who is audience? Current version is in middle, not enough info for recreation, too much info for non-analysts. Jamie sent doc to Josh, Catherine, Erin, Faith, Anu to collect feedback. 
 
 
 # Monday April 22, 2019
