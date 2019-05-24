@@ -1,3 +1,8 @@
+# Thursday May 23, 2019
+DAQ Meeting Notes 5/23
+
+
+
 # Monday April 22, 2019
 DAQ Meeting Notes 4/22
 
